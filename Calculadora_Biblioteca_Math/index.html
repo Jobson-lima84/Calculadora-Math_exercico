@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Match</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="janela">
+        <div class="barra-titulo">
+            <div class="texto-titulo">Calculadora de Função Match</div>
+            <div class="controles-janela">
+                <button aria-label="Minimizar"></button>
+                <button aria-label="Maximizar"></button>
+                <button aria-label="Fechar" class="botao-fechar"></button>
+            </div>
+        </div>
+
+        <div class="corpo-janela">
+            <p>Digite um número para calcular:</p>
+            <div class="grupo-entrada">
+                <input type="number" id="entradaNumero" placeholder="0">
+                <button id="botaoCalcular">Calcular</button>
+            </div>
+            
+            <hr>
+
+            <div id="areaResultado" class="caixa-resultado">
+                <p class="mensagem-vazia">Insira uum valor e clique em calcular</p>
+            </div>
+        </div>
+        <div class="barra-status">
+            <p class="campo-status">Sistema: Pronto</p>
+            <p class="campo-status">Memória: OK</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

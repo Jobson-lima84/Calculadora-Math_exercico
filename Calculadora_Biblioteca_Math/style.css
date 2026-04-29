@@ -1,0 +1,89 @@
+body {
+    background-color: #008080;
+    font-family: 'Tahoma', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.janela {
+    width: 380px;
+    background: #c0c0c0;
+    border: 2px solid;
+    border-color: #dfdfdf #0a0a0a #0a0a0a #dfdfdf;
+    padding: 2px;
+}
+
+.barra-titulo {
+    background: linear-gradient(90deg, #000080, #1084d0);
+    color: white;
+    padding: 3px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.controles-janela button {
+    width: 16px;
+    height: 14px;
+    background: #c0c0c0;
+    border: 1px solid;
+    border-color: #ffffff #808080 #808080 #ffffff;
+    cursor: pointer;
+} 
+
+.corpo-janela {
+    padding: 10px;
+}
+
+input#entradaNumero {
+    padding: 4px;
+    border: 2px solid;
+    border-color: #808080 #ffffff #808080 #ffffff;
+    outline: none;
+    background-color: #ffffff;
+}
+
+button#botaoCalcular {
+    padding: 4px 10px;
+    background: #c0c0c0;
+    border: 2px solid;
+    border-color: #ffffff #808080 #808080 #ffffff;
+    cursor: pointer;
+}
+
+button#botaoCalcular:active {
+    border-color: #808080 #ffffff #ffffff #808080;
+}
+
+.caixa-resultado {
+    background: #ffffff;
+    border: 2px solid;
+    border-color: #808080 #ffffff #ffffff #808080;
+    margin-top: 10px;
+    padding: 8px;
+    height: 180px;
+    overflow-y: auto;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.barra-status {
+    display: flex;
+    margin-top: 5px;
+    gap: 2px;
+}
+
+.campo-status {
+    border: 1px solid;
+    border-color: #808080 #ffffff #ffffff #808080;
+    padding: 10px 5px;
+    font-size: 11px;
+    margin: 0;
+    flex: 1;
+}
+
